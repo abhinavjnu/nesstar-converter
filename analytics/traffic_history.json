@@ -57,129 +57,129 @@
       "uniques": 1
     }
   },
-  "last_updated": "2026-12-16 10:39:30 UTC",
+  "last_updated": "2026-12-17 03:58:57 UTC",
   "pypi": {
     "os_breakdown": {
       "Darwin": 44,
       "Linux": 164,
-      "Windows": 202
+      "Windows": 203
     },
     "python_breakdown": {
       "3.10": 14,
       "3.11": 30,
       "3.12": 210,
-      "3.13": 125,
+      "3.13": 126,
       "3.14": 27,
       "3.15": 3,
       "3.9": 1
     },
     "recent": {
-      "last_day": 2,
-      "last_month": 65,
-      "last_week": 10
+      "last_day": 13,
+      "last_month": 76,
+      "last_week": 20
     },
-    "total_with_mirrors": 2339,
+    "total_with_mirrors": 2331,
     "total_without_mirrors": 754
   },
   "releases": [
     {
       "asset": "nesstar-converter_1.0.9_amd64.deb",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.9",
       "size_mb": 4.74
     },
     {
       "asset": "NesstarConverter-Linux-x86_64-Rust.tar.gz",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.9",
       "size_mb": 6.17
     },
     {
       "asset": "NesstarConverter-macOS-Rust.zip",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.9",
       "size_mb": 7.76
     },
     {
       "asset": "NesstarConverter-Windows-x86_64-Rust.zip",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.9",
       "size_mb": 4.21
     },
     {
       "asset": "NesstarConverter-x86_64.AppImage",
-      "downloads": 0,
+      "downloads": 1,
       "release": "v1.0.9",
       "size_mb": 6.47
     },
     {
       "asset": "nesstar-converter_1.0.8_amd64.deb",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.8",
       "size_mb": 4.74
     },
     {
       "asset": "NesstarConverter-Linux-x86_64-Rust.tar.gz",
-      "downloads": 0,
+      "downloads": 1,
       "release": "v1.0.8",
       "size_mb": 6.17
     },
     {
       "asset": "NesstarConverter-macOS-Rust.zip",
-      "downloads": 8,
+      "downloads": 9,
       "release": "v1.0.8",
       "size_mb": 3.72
     },
     {
       "asset": "NesstarConverter-Windows-x86_64-Rust.zip",
-      "downloads": 7,
+      "downloads": 8,
       "release": "v1.0.8",
       "size_mb": 4.21
     },
     {
       "asset": "NesstarConverter-x86_64.AppImage",
-      "downloads": 0,
+      "downloads": 1,
       "release": "v1.0.8",
       "size_mb": 6.47
     },
     {
       "asset": "nesstar-converter_1.0.7_amd64.deb",
-      "downloads": 0,
+      "downloads": 1,
       "release": "v1.0.7",
       "size_mb": 4.66
     },
     {
       "asset": "NesstarConverter-Linux-x86_64-Rust.tar.gz",
-      "downloads": 2,
+      "downloads": 3,
       "release": "v1.0.7",
       "size_mb": 6.12
     },
     {
       "asset": "NesstarConverter-macOS-Rust.zip",
-      "downloads": 3,
+      "downloads": 4,
       "release": "v1.0.7",
       "size_mb": 3.67
     },
     {
       "asset": "NesstarConverter-Windows-x86_64-Rust.zip",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.7",
       "size_mb": 4.15
     },
     {
       "asset": "NesstarConverter-Linux-x86_64-Rust.tar.gz",
-      "downloads": 1,
+      "downloads": 2,
       "release": "v1.0.6",
       "size_mb": 6.12
     },
     {
       "asset": "NesstarConverter-macOS-Rust.zip",
-      "downloads": 0,
+      "downloads": 1,
       "release": "v1.0.6",
       "size_mb": 3.67
     }
   ],
-  "total_release_downloads": 27,
+  "total_release_downloads": 43,
   "views": {
     "2026-08-17": {
       "count": 0,
