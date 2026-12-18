@@ -57,7 +57,7 @@
       "uniques": 1
     }
   },
-  "last_updated": "2026-12-17 03:58:57 UTC",
+  "last_updated": "2026-12-18 03:20:47 UTC",
   "pypi": {
     "os_breakdown": {
       "Darwin": 44,
@@ -65,20 +65,20 @@
       "Windows": 203
     },
     "python_breakdown": {
-      "3.10": 14,
+      "3.10": 12,
       "3.11": 30,
-      "3.12": 210,
+      "3.12": 212,
       "3.13": 126,
       "3.14": 27,
       "3.15": 3,
       "3.9": 1
     },
     "recent": {
-      "last_day": 13,
-      "last_month": 76,
-      "last_week": 20
+      "last_day": 2,
+      "last_month": 78,
+      "last_week": 21
     },
-    "total_with_mirrors": 2331,
+    "total_with_mirrors": 2318,
     "total_without_mirrors": 754
   },
   "releases": [
