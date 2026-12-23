@@ -1,14 +1,14 @@
 # Nesstar Converter — Analytics & Usage Report
 
-> **Last Updated:** `2026-12-22 04:56:40 UTC` *(Automatically updated daily via GitHub Actions)*
+> **Last Updated:** `2026-12-23 04:09:01 UTC` *(Automatically updated daily via GitHub Actions)*
 
 ## Overview Summary
 
 | Metric | Count | Description |
 |---|---|---|
-| **PyPI Total Downloads (Clean)** | **731** | Direct package installations (excluding mirror indexing bots) |
-| **PyPI Total Downloads (Gross)** | **2,303** | Total recorded package downloads |
-| **PyPI Monthly Installs** | **76** | Installations within the last 30 days |
+| **PyPI Total Downloads (Clean)** | **725** | Direct package installations (excluding mirror indexing bots) |
+| **PyPI Total Downloads (Gross)** | **2,294** | Total recorded package downloads |
+| **PyPI Monthly Installs** | **77** | Installations within the last 30 days |
 | **GitHub Release Binaries** | **43** | Standalone GUI and CLI binary distributions |
 | **Tracked Git Clones** | **7** | Total recorded git clone operations |
 | **Tracked Page Views** | **1** | Total recorded repository page visits |
@@ -19,13 +19,13 @@
 | Operating System | Direct Downloads |
 |---|---|
 | Windows | 204 |
-| Linux | 165 |
+| Linux | 163 |
 | Darwin | 44 |
 
 ### By Python Version
 | Python Version | Direct Downloads |
 |---|---|
-| Python 3.12 | 215 |
+| Python 3.12 | 213 |
 | Python 3.13 | 126 |
 | Python 3.11 | 31 |
 | Python 3.14 | 27 |
