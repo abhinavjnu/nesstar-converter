@@ -57,28 +57,28 @@
       "uniques": 1
     }
   },
-  "last_updated": "2026-12-28 03:59:07 UTC",
+  "last_updated": "2026-12-29 05:22:53 UTC",
   "pypi": {
     "os_breakdown": {
       "Darwin": 45,
-      "Linux": 163,
-      "Windows": 205
+      "Linux": 165,
+      "Windows": 206
     },
     "python_breakdown": {
       "3.10": 10,
       "3.11": 32,
-      "3.12": 213,
+      "3.12": 215,
       "3.13": 126,
-      "3.14": 28,
+      "3.14": 29,
       "3.15": 3,
       "3.9": 1
     },
     "recent": {
-      "last_day": 2,
-      "last_month": 74,
-      "last_week": 15
+      "last_day": 3,
+      "last_month": 75,
+      "last_week": 16
     },
-    "total_with_mirrors": 2294,
+    "total_with_mirrors": 2296,
     "total_without_mirrors": 721
   },
   "releases": [
@@ -102,7 +102,7 @@
     },
     {
       "asset": "NesstarConverter-Windows-x86_64-Rust.zip",
-      "downloads": 2,
+      "downloads": 3,
       "release": "v1.0.9",
       "size_mb": 4.21
     },
@@ -179,7 +179,7 @@
       "size_mb": 3.67
     }
   ],
-  "total_release_downloads": 43,
+  "total_release_downloads": 44,
   "views": {
     "2026-08-17": {
       "count": 0,
