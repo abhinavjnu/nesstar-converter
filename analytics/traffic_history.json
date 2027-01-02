@@ -57,7 +57,7 @@
       "uniques": 1
     }
   },
-  "last_updated": "2027-01-01 04:44:47 UTC",
+  "last_updated": "2027-01-02 04:11:52 UTC",
   "pypi": {
     "os_breakdown": {
       "Darwin": 46,
@@ -75,10 +75,10 @@
     },
     "recent": {
       "last_day": 0,
-      "last_month": 72,
-      "last_week": 13
+      "last_month": 69,
+      "last_week": 8
     },
-    "total_with_mirrors": 2256,
+    "total_with_mirrors": 2261,
     "total_without_mirrors": 719
   },
   "releases": [
